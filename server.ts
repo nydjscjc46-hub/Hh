@@ -89,7 +89,7 @@ import TelegramBot from "node-telegram-bot-api";
   // --- HỆ THỐNG CẤU HÌNH BOT (Đơn hoặc Cụm các Bots) ---
   const config = readConfig();
   // Bot tương tác phải dùng token riêng, không lấy nhầm tokens của BotChinh trong config.json.
-  const INTERACTION_BOT_TOKEN = process.env.INTERACTION_BOT_TOKEN || process.env.BOT_TOKEN_INTERACTION || "8918298510:AAFSIO2Eo3qS92Bo31YhkuLzMv4kGe_JunE";
+  const INTERACTION_BOT_TOKEN = process.env.INTERACTION_BOT_TOKEN || process.env.BOT_TOKEN_INTERACTION || "9212207960:AAE23I_E4uKemPYJQd3WKF0cw-jnIWkTgWY";
   const BOT_TOKENS = [INTERACTION_BOT_TOKEN];
   
   const tokens = BOT_TOKENS.filter(Boolean);
@@ -747,7 +747,7 @@ export const EVENT_REWARD_GIFTCODE_VALUE = 20000;
 export const welcomeStartImagePath = path.join(process.cwd(), "dragon_room_start.png");
 export const gameCatalogImagePath = "danh_sach_tro_choi.jpeg";
 
-export const adminId: number[] = [8691091149, 8936805776];
+export const adminId: number[] = [8835019299];
 if (process.env.ADMIN_ID) {
   process.env.ADMIN_ID.split(",").forEach((id) => {
     const num = parseInt(id.trim(), 10);
@@ -3752,13 +3752,13 @@ ${recentClStats}
     reply_markup: {
       inline_keyboard: [[
         { text: "Nạp Tiền Ngay", icon_custom_emoji_id: "5456230168261566428", url: `https://t.me/${botUsernames[0]}?start=deposit` },
-        { text: "📊 Lịch Sử Phiên", url: "https://t.me/lichsuphiendragon" }
+        { text: "📊 Lịch Sử Phiên", url: "https://t.me/lichssuphiennn" }
       ]],
     },
-  }).catch(() => null);
+  })catch(() => null);
 
   const resultToGroup = `${getRandom3DEmoji()} 🎲 Kết quả phiên ${state.phien} 🎲\n ${diceResults.join("  ")} 👉 ${sumCat} ${clCat} ${taixiuEmoji} ${chanleEmoji}`;
-  bot2.sendMessage("-1004298002180", resultToGroup).catch(() => {});
+  bot2.sendMessage("-1005888943169", resultToGroup).catch(() => {});
 
   let triggerPot = false;
   if (state.forceNextPotExplosion) {

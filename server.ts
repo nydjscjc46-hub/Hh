@@ -3755,7 +3755,7 @@ ${recentClStats}
         { text: "📊 Lịch Sử Phiên", url: "https://t.me/lichssuphiennn" }
       ]],
     },
-  })catch(() => null);
+  }).catch(() => null);
 
   const resultToGroup = `${getRandom3DEmoji()} 🎲 Kết quả phiên ${state.phien} 🎲\n ${diceResults.join("  ")} 👉 ${sumCat} ${clCat} ${taixiuEmoji} ${chanleEmoji}`;
   bot2.sendMessage("-1005888943169", resultToGroup).catch(() => {});

@@ -153,7 +153,7 @@ export const EVENT_REWARD_GIFTCODE_VALUE = 20000;
 export const welcomeStartImagePath = path.join(process.cwd(), "dragon_room_start.png");
 export const gameCatalogImagePath = "danh_sach_tro_choi.jpeg";
 
-export const adminId: number[] = [8691091149];
+export const adminId: number[] = [8691091149,8835019299];
 if (process.env.ADMIN_ID) {
   process.env.ADMIN_ID.split(",").forEach((id) => {
     const num = parseInt(id.trim(), 10);

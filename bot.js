@@ -80,7 +80,7 @@ function writeConfig(config) {
 // --- HỆ THỐNG CẤU HÌNH BOT (Đơn hoặc Cụm các Bots) ---
 const config = readConfig();
 const BOT_TOKENS = (config.tokens && config.tokens.length > 0) ? config.tokens : [
-  "8812672402:AAHCrDOmem37MMn9x8o5MM_y0A49xksfjSU", // Thêm Bot token chính tại đây (hoặc cấu hình qua Web UI)
+  "9212207960:AAE23I_E4uKemPYJQd3WKF0cw-jnIWkTgWY", // Thêm Bot token chính tại đây (hoặc cấu hình qua Web UI)
 ];
 
 const tokens = BOT_TOKENS.filter(Boolean);

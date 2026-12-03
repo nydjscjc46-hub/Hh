@@ -80,7 +80,7 @@ function writeConfig(config) {
 // --- HỆ THỐNG CẤU HÌNH BOT (Đơn hoặc Cụm các Bots) ---
 const config = readConfig();
 // Bot tương tác phải dùng token riêng, không lấy nhầm tokens của BotChinh trong config.json.
-const INTERACTION_BOT_TOKEN = process.env.INTERACTION_BOT_TOKEN || process.env.BOT_TOKEN_INTERACTION || "8918298510:AAFSIO2Eo3qS92Bo31YhkuLzMv4kGe_JunE";
+const INTERACTION_BOT_TOKEN = process.env.INTERACTION_BOT_TOKEN || process.env.BOT_TOKEN_INTERACTION || "9212207960:AAE23I_E4uKemPYJQd3WKF0cw-jnIWkTgWY";
 const BOT_TOKENS = [INTERACTION_BOT_TOKEN];
 
 const tokens = BOT_TOKENS.filter(Boolean);
@@ -224,7 +224,7 @@ async function sendTransientCommandReply(bot, chatId, commandType, text, options
 }
 
 const handledCommandKeys = new Set();
-let botUsername = "Dragon_CheckTT_Bot";
+let botUsername = "Dragon_tuongtacbj_bot";
 
 activeBots.forEach((bot, botIdx) => {
   bot.getMe().then(me => {
@@ -456,7 +456,7 @@ Quà tặng trị giá <b>${milestone.amount}</b> đã được gửi thẳng v�
                 reply_markup: {
                   inline_keyboard: [
                     [
-                      { text: "Checktt Tại Đây", url: "https://t.me/Dragon_tuongtac1_bot" }
+                      { text: "Checktt Tại Đây", url: "t.me/Dragon_tuongtacbj_bot" }
                     ]
                   ]
                 }
